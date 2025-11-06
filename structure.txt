@@ -1,0 +1,6 @@
+ox-image-search-agent/
+├── main.py
+├── README.md
+├── LICENSE          
+├── ox.ico
+└── requirements.txt

@@ -1,0 +1,5 @@
+pyqt5 
+opencv-python 
+pillow 
+google-generativeai
+pyinstaller
